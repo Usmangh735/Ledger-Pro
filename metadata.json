@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Remix: Smart Note",
+  "description": "A personal cash book with animated budget tracking, custom categories, financial charts, and server-side smart AI helper insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

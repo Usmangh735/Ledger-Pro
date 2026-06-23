@@ -1,0 +1,23 @@
+{
+  "short_name": "Cashbook",
+  "name": "Cashbook",
+  "icons": [
+    {
+      "src": "/cashbook_pwa_icon.jpg",
+      "type": "image/jpeg",
+      "sizes": "192x192",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/cashbook_pwa_icon.jpg",
+      "type": "image/jpeg",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#07080d",
+  "theme_color": "#07080d",
+  "display": "standalone",
+  "orientation": "portrait"
+}
